@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/gba/projects/ServiceControl/build",
+  "command": "/usr/bin/g++  -I/home/gba/projects/ServiceControl/include -g -Wall -Wextra -Wpedantic -lssl -lcrypto -lsqlite3 -std=gnu++20 -o CMakeFiles/Controller.dir/src/main.cpp.o -c /home/gba/projects/ServiceControl/src/main.cpp",
+  "file": "/home/gba/projects/ServiceControl/src/main.cpp"
+},
+{
+  "directory": "/home/gba/projects/ServiceControl/build",
+  "command": "/usr/bin/g++  -I/home/gba/projects/ServiceControl/include -g -Wall -Wextra -Wpedantic -lssl -lcrypto -lsqlite3 -std=gnu++20 -o CMakeFiles/Controller.dir/src/server.cpp.o -c /home/gba/projects/ServiceControl/src/server.cpp",
+  "file": "/home/gba/projects/ServiceControl/src/server.cpp"
+}
+]

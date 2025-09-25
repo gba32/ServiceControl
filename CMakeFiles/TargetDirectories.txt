@@ -1,0 +1,3 @@
+/home/gba/projects/ServiceControl/CMakeFiles/Controller.dir
+/home/gba/projects/ServiceControl/CMakeFiles/edit_cache.dir
+/home/gba/projects/ServiceControl/CMakeFiles/rebuild_cache.dir

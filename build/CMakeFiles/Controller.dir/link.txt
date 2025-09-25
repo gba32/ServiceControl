@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/Controller.dir/src/main.cpp.o CMakeFiles/Controller.dir/src/server.cpp.o -o Controller   -L/usr/local/lib  -Wl,-rpath,/usr/local/lib /usr/lib/x86_64-linux-gnu/libsqlite3.so /usr/lib/x86_64-linux-gnu/libcrypto.so /usr/lib/x86_64-linux-gnu/libssl.so -Wl,-Bstatic -lbcrypt -Wl,-Bdynamic /usr/lib/x86_64-linux-gnu/libcrypto.so 

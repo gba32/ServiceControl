@@ -1,0 +1,4 @@
+#ifndef GBA_DOCKER_NETWORK
+#define GBA_DOCKER_NETWORK
+
+#endif
